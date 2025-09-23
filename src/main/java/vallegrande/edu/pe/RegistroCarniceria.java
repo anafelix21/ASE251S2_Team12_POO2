@@ -3,13 +3,13 @@ package vallegrande.edu.pe;
 import javax.swing.*;
 import java.awt.*;
 
-public class RegistroFerreteria extends JFrame {
+public class RegistroCarniceria extends JFrame {
     private JPanel panelUsuario, panelEmpresa;
     private JToggleButton toggleTipo;
 
-    public RegistroFerreteria() {
+    public RegistroCarniceria() {
         // Configuración de ventana
-        setTitle("Registro Ferretería");
+        setTitle("Registro Carnicería");
         setSize(700, 600);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -180,6 +180,6 @@ public class RegistroFerreteria extends JFrame {
     }
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(RegistroFerreteria::new);
+        SwingUtilities.invokeLater(RegistroCarniceria::new);
     }
 }
